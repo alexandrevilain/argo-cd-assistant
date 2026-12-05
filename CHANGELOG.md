@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/alexandrevilain/argo-cd-assistant/compare/v0.4.1...v0.5.0) (2026-12-05)
+
+
+### Features
+
+* **extension:** upgrade UI extension to React 19 for ArgoCD 3.5+ ([#243](https://github.com/alexandrevilain/argo-cd-assistant/issues/243)) ([099d409](https://github.com/alexandrevilain/argo-cd-assistant/commit/099d409506536ed8e7d3c99f439970913423e9a8))
+
 ## [0.4.1](https://github.com/alexandrevilain/argo-cd-assistant/compare/v0.4.0...v0.4.1) (2026-09-28)
 
 
